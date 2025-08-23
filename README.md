@@ -1,6 +1,6 @@
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Sub+To+Woundfast.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=LOLOLOLOLOLOLOLOLO+O.)](https://git.io/typing-svg)
 
 --- BEGIN RANDOM STATS ---
 
